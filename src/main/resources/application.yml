@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: luanvan-2025
+  datasource:
+    url: jdbc:mysql://localhost:3306/DBbosat?useSSL=false&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+jwt:
+  secret: Ym9zYXRfY3VhX21pbmhfZHVuZ19jaHVfa2hvYV9iaV9tYXRfZGF1X25oYXQ=
